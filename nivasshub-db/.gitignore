@@ -1,0 +1,30 @@
+# Database binaries / backups
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.bacpac
+*.dacpac
+
+# Secrets and local config
+.env
+*.local.sql
+*.secret
+appsettings*.json
+connectionstrings*.config
+
+# Data exports (never commit real customer / KYC data)
+data-exports/
+*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Original export (regenerate instead of committing)
+DB_Schema.docx
+schema_export*.sql

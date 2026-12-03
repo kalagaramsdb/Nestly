@@ -1,0 +1,19 @@
+/****** Object:  Table [dbo].[Niv_Vehicle_Type_Master]    Script Date: 12/3/2026 9:34:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[Niv_Vehicle_Type_Master](
+	[vehicle_type] [varchar](20) NOT NULL,
+	[vehicle_type_name] [varchar](50) NOT NULL,
+	[isactive] [varchar](20) NOT NULL,
+ CONSTRAINT [PK_Niv_Vehicle_Type_Master] PRIMARY KEY CLUSTERED 
+(
+	[vehicle_type] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY],
+ CONSTRAINT [UQ_Niv_Vehicle_Type_Master_Name] UNIQUE NONCLUSTERED 
+(
+	[vehicle_type_name] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO

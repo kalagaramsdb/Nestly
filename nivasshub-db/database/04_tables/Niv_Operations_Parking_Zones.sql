@@ -1,0 +1,18 @@
+/****** Object:  Table [dbo].[Niv_Operations_Parking_Zones]    Script Date: 12/3/2026 9:34:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[Niv_Operations_Parking_Zones](
+	[parking_zone] [bigint] IDENTITY(1,1) NOT NULL,
+	[society_id] [bigint] NOT NULL,
+	[tower_id] [bigint] NOT NULL,
+	[name] [varchar](150) NOT NULL,
+	[parking_level] [varchar](30) NULL,
+	[status] [varchar](10) NULL,
+ CONSTRAINT [PK_Niv_Operations_Parking_Zones] PRIMARY KEY CLUSTERED 
+(
+	[parking_zone] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
